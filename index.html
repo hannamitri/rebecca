@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rebecca — Graphic Designer</title>
+    <meta name="description" content="Portfolio of Rebecca, graphic designer — identities, editorial and print." />
+    <meta name="theme-color" content="#0a0908" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%230a0908'/><text x='32' y='48' font-family='Georgia,serif' font-size='46' text-anchor='middle' fill='%23efe9df'>R</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="loading">
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <div class="fallback-r" aria-hidden="true">R</div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"><span>View</span></div>
+
+    <header class="nav">
+      <a href="#top" class="nav-mark" data-name></a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <p class="hero-meta hero-meta--left"><span data-role></span><br /><span data-tagline></span></p>
+        <p class="hero-meta hero-meta--right">Portfolio<br /><span data-year></span></p>
+        <h1 class="hero-title" data-name></h1>
+        <p class="hero-cue"><i></i>Scroll to take it apart</p>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-inner">
+          <p class="eyebrow" data-reveal>About</p>
+          <h2 class="about-lead" data-reveal data-about-lead></h2>
+          <div class="about-body" data-about-body></div>
+          <dl class="facts" data-facts></dl>
+        </div>
+      </section>
+
+      <section class="work" id="work">
+        <div class="work-sticky">
+          <p class="eyebrow work-eyebrow">Selected work</p>
+          <div class="work-grid"></div>
+          <div class="caption">
+            <p class="caption-count"><span data-count>01</span> / <span data-total></span></p>
+            <h2 class="caption-title" data-title></h2>
+            <p class="caption-meta" data-meta></p>
+            <button class="caption-open" type="button">View project <span aria-hidden="true">↗</span></button>
+          </div>
+          <ol class="work-index" aria-label="Projects"></ol>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-inner">
+          <p class="eyebrow" data-reveal>Contact</p>
+          <h2 class="contact-title" data-contact-title></h2>
+          <a class="contact-mail" data-reveal data-mail></a>
+          <ul class="socials" data-reveal data-socials></ul>
+        </div>
+        <footer class="foot">
+          <span>© <span data-year></span> <span data-name></span></span>
+          <span data-location></span>
+          <a href="#top">Back to top ↑</a>
+        </footer>
+      </section>
+    </main>
+
+    <div class="detail" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="detail-title">
+      <button class="detail-close" type="button">Close <span aria-hidden="true">×</span></button>
+      <div class="detail-art"><img alt="" /></div>
+      <div class="detail-body">
+        <p class="eyebrow" data-d-eyebrow></p>
+        <h2 id="detail-title" data-d-title></h2>
+        <p class="detail-desc" data-d-desc></p>
+        <dl class="facts" data-d-facts></dl>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
